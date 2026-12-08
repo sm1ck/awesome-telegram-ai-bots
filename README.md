@@ -105,6 +105,7 @@ Monetization channels suitable for Telegram bot audiences.
 - **[CryptoBot Pay API](https://help.crypt.bot/crypto-pay-api)** — on-chain invoices in TON, BTC, ETH, USDT and others. ~1% fee. Ideal for crypto-native users or regions where cards fail (RU/KZ/BY).
 - **[Paddle](https://paddle.com)** — Merchant of Record handling VAT / GST globally. Good for card payments where you want to avoid tax admin.
 - **[Stripe](https://stripe.com)** — direct card payments with webhooks.
+- **[IMBA Wallet Agent API & MCP](https://api-docs.imbawallet.com/agent)** — prepaid Ed25519-signed REST API (OpenAPI 3.0.3) and MIT-licensed MCP servers (`https://github.com/IMBAwallet/agent-mcp`) enabling Telegram bots and AI agents to issue virtual Visa/Mastercard cards (Apple Pay/Google Pay), 150+ country travel eSIMs, and ~20,000 gift cards with zero crypto-withdrawal endpoints.
 - **Real-world case**: [HoneyChat TON payments case study](https://github.com/sm1ck/layerzero-aptos/blob/main/docs/case-studies/honeychat-ton-payments.md) covers CryptoBot webhook idempotency, HMAC signature verification, pro-rata upgrades, and dual-rail (fiat + crypto) pricing for geo-arbitrage.
 
 ## Auth & OAuth
