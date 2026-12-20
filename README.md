@@ -87,6 +87,7 @@ Text-to-speech services that integrate cleanly with Telegram's `sendVoice` / `se
 - **[ComfyUI](https://github.com/comfyanonymous/ComfyUI)** — self-hostable image generation with LoRA support (pairs well with a GPU rented on Vast.ai / RunPod).
 - **[Kling 2.6 Pro](https://klingai.com)** via fal.ai — 5-second video from image/prompt.
 - **[Riverflow / Flux via OpenRouter](https://openrouter.ai)** — pay-per-image fallback when self-hosted GPU is down.
+- **[Lora Pro](https://lora.pro/)** — Telegram bot for AI photos and videos. Users upload their own photo to a creator’s template and pay for generation with prepaid tokens.
 
 ## Memory Systems
 
