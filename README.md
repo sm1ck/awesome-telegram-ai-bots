@@ -60,7 +60,7 @@ This is the most active niche on Telegram right now — character-based AI chat 
 - **[Character.AI](https://character.ai)** — web + mobile, $9.99/mo c.ai+ (20% off annual = $7.92/mo). 10M+ community characters, generous free text tier, Imagine Gallery (image gen, c.ai+ since March 2026), unlimited voice calls (c.ai+). Strong content filter makes it unsuitable for romantic / adult roleplay compared to the above.
 - **[Replika](https://replika.com)** — mobile-first with web, Pro $19.99/mo (or $5.83/mo annual) / Ultra $29.99/mo. 3D avatar customization, AR/VR support, emotional-support positioning. Romantic features available on paid tiers.
 
-*If you maintain a Telegram AI companion bot not listed here, open a PR. Keep entries factual — stale pricing is the #1 reason readers lose trust in curated lists.*
+- **[@IshitaVermaBot](https://t.me/IshitaVermaBot?start=src_github-awesome-telegram-ai-bots)** — 18+ AI Hindi companion chat bot (adults only): Hindi me dost jaisi baat-cheet, yaad rakhti hai. Disclosure: this is our own bot, submitted by its operator.*If you maintain a Telegram AI companion bot not listed here, open a PR. Keep entries factual — stale pricing is the #1 reason readers lose trust in curated lists.*  If you maintain a Telegram AI companion bot not listed here, open a PR. Keep entries factual — stale pricing is the #1 reason readers lose trust in curated lists.*
 
 ## LLM Integration
 
